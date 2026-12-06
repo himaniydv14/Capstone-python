@@ -1,0 +1,35 @@
+# Weekly Study Time Tracker – Project Plan
+
+## Objective
+To develop a menu-driven Python application that allows students to record, view, and analyze their weekly study time.
+
+## Record Fields
+Each study session contains:
+1. Day (1–7)
+2. Subject
+3. Minutes studied
+
+## Program Design
+- A StudySession class represents one study session.
+- A constructor initializes day, subject, and minutes.
+- A menu-driven loop provides five options.
+- Conditional statements execute the selected option.
+- Functions handle adding, viewing, summarizing, and visualizing study sessions.
+
+## Data Storage
+Study sessions are stored permanently in a CSV file named study_log.csv.
+
+## Data Analysis
+- NumPy calculates total study time, average session time, and longest session.
+- Pandas reads the CSV and groups study time by subject and day.
+
+## Visualization
+Matplotlib generates:
+1. A bar chart showing total study minutes by subject.
+2. A line chart showing total study minutes by day.
+
+## Error Handling
+Try-except blocks handle invalid inputs and missing CSV files.
+
+## Expected Outcome
+A working application that helps students track and analyze their weekly study time.
